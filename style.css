@@ -51,23 +51,25 @@ body{
     pointer-events: none;
 }
 
-.worm{
-    position: absolute;
-    bottom: -15px;
-    left: 50%;
-    width: min(280px, 65vw);
-    transform: translate3d(-50% , 100% , 0);
-    animation:  wormRise 1.8s cubic-bezier(0.22, 1, 0.36 , 1) forwards;
-    will-change: transform;
-    pointer-events: none;
+.worm {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: min(340px, 75vw);
+  filter: drop-shadow(0 -10px 30px rgb(255 85 0 / 0.35));
+  transform: translate3d(-50%, 100%, 0);
+  animation: wormRise 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform;
+  pointer-events: none;
 }
+
 
 @keyframes wormRise{
     from{
         transform: translate3d(-50%, 100% ,0);
     }
     to{
-        transform: translate3d(-50%, 12% , 0);
+        transform: translate3d(-50%, 0% , 0);
     }
 }
 
@@ -78,18 +80,20 @@ body{
 }
 
 .sub{
-    color: var(--accent-primary);
-    font-size: 0.85rem;
-    font-weight: 600px;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 600;
     text-transform: uppercase;
+    text-shadow: 0 2px 10px #000;
     letter-spacing: 0.3rem;
     margin-inline-start: 0.3rem;
     margin-bottom: 0.3rem;
 }
 
 h1{
-    font-size: clamp(2.4rem, 6vw 4.5rem);
-    line-height: 1,1rem;
+    font-size: clamp(2.4rem, 6vw ,4.5rem);
+    line-height: 1.1;
+    text-transform: uppercase;
     letter-spacing: 0.2em;
     margin-inline-start: 0.2rem;
     text-shadow: 0 0  28px rgb(255 85 0/0.65);
@@ -105,11 +109,11 @@ h1{
     background: rgb(10 9 8/0.85);
     border: 1px solid var(--accent-primary);
     color:var(--accent-primary);
-    padding: 0.9rem, 2.2rem;
+    padding: 0.9rem  2.2rem;
     font-weight: 600;
     letter-spacing: 0.2rem;
     cursor: pointer;
-    transition: 25s; 
+    transition: 0.25s; 
 }
 
 .btn:hover{
@@ -125,7 +129,7 @@ h1{
     z-index: 50;
     background-color: rgb(10 9 8/0.85);
     backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(180px);
+    -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px  solid var(--border-subtle);
     padding: 1rem clamp(1rem, 4vw, 2rem);
     display: flex;
@@ -153,7 +157,7 @@ h1{
 }
 
 .tab:hover,
-.tab:active {
+.tab.active {
     color:var(--text-primary);
     border-color: var(--accent-secondary);
     background: rgb(255 85 0/0.1);
@@ -185,7 +189,7 @@ main{
     background-color: var(--surface-elevated);
     border: 1px solid var(--border-subtle);
     color: var(--text-secondary);
-    padding: 0.5rem 1,1rem;
+    padding: 0.5rem 1.1rem;
     font-size: 0.78rem;
     letter-spacing: 0.14rem;
     cursor: pointer;
@@ -193,14 +197,14 @@ main{
 }
 
 .filter.active,
-.filter.hover {
+.filter:hover {
     border-color: var(--accent-secondary);
     color: var(--accent-secondary);
 }
 
 #timeline {
     display: grid;
-    gap: 1,2rem;
+    gap: 1.2rem;
 }
 
 

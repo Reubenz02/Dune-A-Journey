@@ -2,28 +2,28 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8"/>
-    <meta name ="viewpoint" content ="width=device-width, initial-scale=1.0"/>
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0"/>
     <title>Dune: A Journey</title>
     <link rel="stylesheet" href="style.css"/>
 </head>
 
 <body>
-    <section id="intro-screen" class="intro-overlay">
+    <section id="intro-screen" class="intro">
         <div class="dune-horizon"></div>
-        <div class="worm-conatiner">
-            <svg viewbox ="0 0 240 360" class="worm-svg" aria-hidden="true">
+        <div class="worm">
+            <svg viewBox ="0 0 240 340" class="worm-svg" aria-hidden="true">
                 <path d="M35, 340 , C20 , 200 , 45 , 85 , 120 , 15 , C195 , 85, 220 , 200, 205, 340 Z" fill="#14100d" stroke="#d9a05b" stroke-width="3"/>
                 <circle cx="120" cy="92"r="42" fill="#080706" stroke="#ff5500" stroke-width="2.5"/>
-                <circle cx="120" cy="92" r="42" fill="none" stroke="#d9a05b" stroke-dasharray="4 5" stroke-width=""/>
+                <circle cx="120" cy="92" r="42" fill="none" stroke="#d9a05b" stroke-dasharray="4 5" stroke-width="4"/>
 
             </svg>
         </div>
 
-        <div class="intro-content">
-            <p class="subtitle">Dune: A Journey</p>
+        <div class="intro-text">
+            <p class="sub">Dune: A Journey</p>
             <h1>Welcome To Dune</h1>
-            <p class="into-desc">Everything you need to remember from Part One &amp; Part Two</p>
-            <button id="enter-btn" class="dune-btn">Enter Briefing</button>
+            <p class="intro-desc">Everything you need to remember from Part One &amp; Part Two</p>
+            <button id="enter-btn" class="btn">Enter Briefing</button>
         </div>
     </section>
 
@@ -40,14 +40,14 @@
             <section id="recap" class="page">
                 <h3>What Happened So Far</h3>
                 <div class="filters">
-                    <button class="filters active" data-part="part1">PART 1</button>
+                    <button class="filter active" data-part="part1">PART 1</button>
                     <button class="filters active" data-part="part2">PART 2</button>
                     <button class="filters active" data-part="part3">PART 3 SETUP</button>
                 </div>
                 <div id="timeline"></div>
             </section>
 
-            <section id="cards" class="page=hidden">
+            <section id="cards" class="page hidden">
                 <h3>CHARACTERS(CLICK TO FLIP)</h3>
                 <div class="grid">
 
@@ -66,37 +66,37 @@
                         </div>
                     </div>
 
-                    <div class="card" onclick="this.classList.toggle('flipped')"
-                    <div class="inner">
-                        <div class="front">
-                            <span>BENE GESSERIT</span>
-                            <h4>Lady Jessica</h4>
-                            <p>Paul's Mother who drank the Water of Life and spread prophecy</p>
-                        </div>
-                        <div class="back">
-                            <span>PART 3 STATUS</span>
-                            <h4>Reverend Mother</h4>
-                            <p>Leads the Fremen religion while speaking her unborn daughter, Alia.</p>
-                        </div>
-                    </div>
-                </div>
+                    <div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="inner">
+    <div class="front">
+      <span>BENE GESSERIT</span>
+      <h4>Lady Jessica</h4>
+      <p>Paul's Mother who drank the Water of Life and spread prophecy</p>
+    </div>
+    <div class="back">
+      <span>PART 3 STATUS</span>
+      <h4>Reverend Mother</h4>
+      <p>Leads the Fremen religion while speaking to her unborn daughter, Alia.</p>
+    </div>
+  </div>
+</div>
+
 
                 <div class="card" onclick="this.classList.toggle('flipped')">
-                    <div class="inner">
-                        <div class="front">
-                            <span>HOUSE CORRINO</span>
-                            <h4>Princess Irulan</h4>
-                            <p>Daughter of the deposed Emperor and a Bene Gesserit scholor.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            </section>
-        </main>
+  <div class="inner">
+    <div class="front">
+      <span>HOUSE CORRINO</span>
+      <h4>Princess Irulan</h4>
+      <p>Daughter of the deposed Emperor and a Bene Gesserit scholar.</p>
     </div>
+    <div class="back">
+      <span>PART 3 STATUS</span>
+      <h4>Empress</h4>
+      <p>Married Paul in name only so he could legally claim the throne.</p>
+    </div>
+  </div>
+</div>
 
-    <script src="script.js"></script>
-</body>
 </html> 
 
 
